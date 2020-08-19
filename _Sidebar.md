@@ -3,6 +3,8 @@
 
 >[Vim and Git tools](https://github.com/itcig/git-sandbox/wiki/Local-Setup:-Vim-and-git)
 
+>[Prettier Plugin for PHPStorm](https://github.com/itcig/git-sandbox/wiki/Local-Setup:-PHPStorm-Prettier-Plugin)
+
 ### [Git Best Practices](https://github.com/itcig/git-sandbox/wiki/Git-Best-Practices)
 >[Branching](https://github.com/itcig/git-sandbox/wiki/Branching)
 
