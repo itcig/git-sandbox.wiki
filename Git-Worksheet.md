@@ -1,31 +1,31 @@
 # <a name="git-worksheet"></a> Git Worksheet :writing_hand:
 
-Review the [Git Best Practices](#git-best-practices) below.
+Review the [Git Best Practices page](https://github.com/itcig/git-sandbox/wiki/Git-Best-Practices).
 
 ## <a name="step-one"></a>Step One - The new process
 
 1. Decided what feature you would like to add to the sandbox (this can be as complex or simple as you'd like)
-1. Create a feature branch using the format outlined in the [Branches section](#branches)
+1. Create a feature branch using the format outlined in the [Branches page](https://github.com/itcig/git-sandbox/wiki/Branching)
 1. Make some changes
 1. Use `git add [file name]` to stage the changes
-    - Commit the change(s) grouping them into commits using the standards outline in the [Commits section](#commits)
+    - Commit the change(s) grouping them into commits using the standards outlined on the [Commits page](https://github.com/itcig/git-sandbox/wiki/Commits)
 1. When ready to commit type `git commit` and press return
-1. Write the commit message (title and body) utilizing the [Commit Messages Section](#commit-messages)
+1. Write the commit message (title and body) utilizing the standards outlined in the [Commit Messages section](https://github.com/itcig/git-sandbox/wiki/Commits#-commit-messages)
 1. Repeat the prior three steps until all changes for your branch have been committed
 1. Push the changes to the remote repo `git push origin [your branch name]`
 1. Create a Pull Request on [Github](https://github.com/itcig/git-sandbox/compare) from `[your branch name]` into the `main` branch
-1. Use the format outline in the [Pull Requests section](#pull-requests) to create a name and body for the PR's message
+1. Use the format outline in the [Pull Requests section](https://github.com/itcig/git-sandbox/wiki/Pull-Requests) to create a name and body for the PR's message
 1. Scroll down and click `Squash and merge` (if this is not an option the Merge button will have a dropdown that can be clicked to select Squash and Merge)
-1. Using the format listed in the [Merge section](#merge) create the commit message for the merge (this will be the only commit that will be seen on the `main` branch)
+1. Using the format listed on the [Merge page](https://github.com/itcig/git-sandbox/wiki/Merging) create the commit message for the merge (this will be the only commit that will be seen on the `main` branch)
 1. After the merge is completed see the [commit log for the main branch](https://github.com/itcig/git-sandbox/commits/main), you should only see the merge commit listed
-1. Create a new release for your merged changes (this will be automated later on) see the [Releases section](#releases)
+1. Create a new release for your merged changes (this will be automated later on) see the [Releases section](https://github.com/itcig/git-sandbox/wiki/Releases)
 1. [View the release on Github](https://github.com/itcig/git-sandbox/releases)
 
 ## <a name="step-two"></a>Step Two - Correcting commit messages
 
 1. Again, create a branch off of the _main_ branch for a bug or feature `git checkout main` then `git checkout -b [my step two branch]`
 1. As before make some changes
-1. Commit the changes, but include some typos, bad information, or incorrect fromatting in the commit message(s)
+1. Commit the changes, but include some typos, bad information, or incorrect formatting in the commit message(s)
     - Make sure there are **multiple** commits
 1. Push the changes to Github
 1. Now from your branch create a new branch `git checkout -b [my step three branch]`, this will be used in [Step Three](#step-three)
@@ -93,7 +93,7 @@ Review the [Git Best Practices](#git-best-practices) below.
 ![Image of the destructive power of a git force push](https://media.makeameme.org/created/git-push-origin-kk91mu.jpg)
 
 
-## <a name="step-four"></a>Step Four - Removing commits from the _main_ branch
+## *Optional* <a name="step-four"></a>Step Four - Removing commits from the _main_ branch
 
 1. Again, create a branch. This time for bug that doesn't exist
 1. As before make some changes
