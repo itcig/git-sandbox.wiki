@@ -1,11 +1,18 @@
-# Local Repo Setup :computer:
-
--   Clone the [git-sandbox repo](https://github.com/itcig/git-sandbox) to your local machine `git clone https://github.com/itcig/git-sandbox.git`
--   Once the repo has been cloned open the git-sandbox directory and run `yarn` to install the npm packages
--   Next run `composer install` to install the php dependencies
--   Create a [Personal access token](https://github.com/settings/tokens) for release-it
--   Then add the following to your ~/.bash_profile `export GITHUB_TOKEN="[github personal access token]"`
-    - Run `vim ~/.bash_profile`
-    - Press `i` to enter Vim's insert mode
-    - Add `export GITHUB_TOKEN="[github personal access token]"`
-    - Press the escape key and enter `:wq` to save and exit Vim
+1. Clone the [git-sandbox repo](https://github.com/itcig/git-sandbox) to your local :computer: 
+   1. run `git clone https://github.com/itcig/git-sandbox.git`
+1. Once the repo has been cloned open the git-sandbox directory and install the npm packages
+   1. run `yarn`
+1. Next install the php dependencies
+   1. run `composer install`
+1. Create a [Personal access token](https://github.com/settings/tokens) for release-it
+   1. Click **Generate new token** in the upper right
+   1. Input your Github password if prompted and click **Confirm password**
+   1. In the **Note** field I recommend a format like <hardware>: <app that needs the token> <date> ie. macbook pro: release-it 2020.08.17
+   1. Check the box next to **repo** (this is all the access release it should need)
+   1. Scroll to the bottom of the page and click **Generate token**
+   1. Once it's saved you should see the token at the top of the page, copy the token (if you leave the page you will not be able to recover the token and a new one will need to be created)
+1. Then add the following to your ~/.bash_profile `export GITHUB_TOKEN="[github personal access token]"`
+    1. Run `vim ~/.bash_profile`
+    1. Press `i` to enter Vim's insert mode
+    1. Add `export GITHUB_TOKEN="[github personal access token]"`
+    1. Press the escape key and enter `:wq` to save and exit Vim
