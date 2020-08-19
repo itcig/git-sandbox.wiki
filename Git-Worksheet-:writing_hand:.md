@@ -1,6 +1,4 @@
-# <a name="git-worksheet"></a> Git Worksheet :writing_hand:
-
-Review the [Git Best Practices page](https://github.com/itcig/git-sandbox/wiki/Git-Best-Practices).
+Review the [Git Best Practices page](https://github.com/itcig/git-sandbox/wiki/Git-Best-Practices) before proceeding
 
 ## <a name="step-one"></a>Step One - The new process
 
