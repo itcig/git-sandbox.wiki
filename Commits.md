@@ -1,5 +1,4 @@
-# <a name="commits"></a> Commits
-
+## Best Practices
 -   Make the smallest changes possible for each commit
 -   A commit should revolve around a single fix or task
 -   Only commit when a block of work is complete
