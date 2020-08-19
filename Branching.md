@@ -1,4 +1,5 @@
-# <a name="branches"></a> Branches
+Create new branches off of the _main_ branch
 
--   Create new branches off of master prefacing them with your capitalized initials followed by a hyphen
--   Then add the name of the feature or bug ie. `HR-my-feature` or `HR-publication-nav-bug`
+Preface the new branch name with your capitalized initials followed by a hyphen
+
+Then add the name of the feature or bug ie. `HR-my-feature` or `HR-publication-nav-bug`
