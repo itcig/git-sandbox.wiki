@@ -1,4 +1,4 @@
-### [Local Setup]()
+### [Local Setup](https://github.com/itcig/git-sandbox/wiki/Local-Setup)
 >[Sandbox Repo](https://github.com/itcig/git-sandbox/wiki/Local-Setup:-Sandbox-Repo)
 
 >[Vim and Git tools](https://github.com/itcig/git-sandbox/wiki/Local-Setup:-Vim-and-git)
