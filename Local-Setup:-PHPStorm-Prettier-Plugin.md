@@ -19,7 +19,7 @@ You may also setup PHPStorm to format the files as soon as the file is saved
 1. Click **Prettier**
 1. Make sure the **Node interpreter:** field is properly set
 1. Make sure the **Prettier package:** field has the path to the prettier packager ie. `.../git-sandbox/node_modules/prettier`
-1. In the **Run for files:** field add the following between the curly braces `css,scss,sass,php` 
+1. In the **Run for files:** field add the following between the curly braces `css,scss,sass,json,php` 
 1. Check the box next to **On code reformat** and **On save**
 1. Click **Apply** at the bottom of the preferences window
 
