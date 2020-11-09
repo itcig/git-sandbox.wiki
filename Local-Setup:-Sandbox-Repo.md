@@ -16,3 +16,12 @@
     1. Press `i` to enter Vim's insert mode
     1. Add `export GITHUB_TOKEN="[github personal access token]"`
     1. Press the escape key and enter `:wq` to save and exit Vim
+   
+<!-- (resetting ordered list) -->
+   ###DOCKER 
+           if you want to set this up as a docker environment:
+           
+   1. Download Docker [here](https://www.docker.com/products/docker-desktop), follow the account and installation directions.
+   1. Make sure Docker is running (Mac: small whale icon in toolbar menu), then in the root of the git-sandbox directory, run `docker-compose up -d`.
+   1. Voila, a new container will be created with a generated name (such as `git-sandbox_web_1`).
+   1. If you'd like to stop the container, run `docker-compose down`.
