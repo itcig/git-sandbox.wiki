@@ -24,5 +24,5 @@ You may also setup PHPStorm to format the files as soon as the file is saved
 1. Click **Apply** at the bottom of the preferences window
 
 ## Use
-- On macOS: reformat with prettier by pressing _Alt-Shift-Cmd-P_
+- On macOS: reformat with prettier by pressing _Opt-Shift-Cmd-P_
 - On Windows/Linux: reformat with prettier by pressing _Alt-Shift-Ctrl-P_

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="c6bea000-83f3-4d3b-93ef-d6298dfaf6ce" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/Branching.md" beforeDir="false" afterPath="$PROJECT_DIR$/Branching.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Local-Setup:-PHPStorm-Prettier-Plugin.md" beforeDir="false" afterPath="$PROJECT_DIR$/Local-Setup:-PHPStorm-Prettier-Plugin.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Local-Setup:-Sandbox-Repo.md" beforeDir="false" afterPath="$PROJECT_DIR$/Local-Setup:-Sandbox-Repo.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings" synchronizationState="DONT_SYNCHRONIZE">
+    <execution />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="PhpXdebugProxy" ide_key="PHPSTORM" port="9009" />
+  <component name="ProjectId" id="1isvdpLBjGBAwIlePuaXay3K23u" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="nodejs_interpreter_path.stuck_in_default_project" value="/usr/local/bin/node" />
+    <property name="nodejs_npm_path_reset_for_default_project" value="true" />
+    <property name="nodejs_package_manager_path" value="npm" />
+    <property name="prettier.files.pattern" value="{**/*,*}.{css,scss,sass,json,php,js,ts,jsx,tsx}" />
+    <property name="prettierjs.PrettierConfiguration.Package" value="$PROJECT_DIR$/../git-sandbox/node_modules/prettier" />
+    <property name="run.prettier.on.save" value="true" />
+    <property name="settings.editor.selected.configurable" value="settings.javascript.prettier" />
+    <property name="vue.rearranger.settings.migration" value="true" />
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c6bea000-83f3-4d3b-93ef-d6298dfaf6ce" name="Default Changelist" comment="" />
+      <created>1602709203758</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1602709203758</updated>
+      <workItem from="1602709204810" duration="2719000" />
+      <workItem from="1602863614047" duration="178000" />
+      <workItem from="1602872840237" duration="1652000" />
+      <workItem from="1602875054447" duration="1743000" />
+      <workItem from="1603127223809" duration="242000" />
+      <workItem from="1603210131064" duration="1097000" />
+      <workItem from="1603381255686" duration="1336000" />
+      <workItem from="1603468404711" duration="1081000" />
+      <workItem from="1603491435977" duration="358000" />
+      <workItem from="1604932209737" duration="2047000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="759" y="-944" key="SettingsEditor" timestamp="1602875467650">
+      <screen x="693" y="-1057" width="1920" height="1057" />
+    </state>
+    <state x="759" y="-944" key="SettingsEditor/0.23.1440.877/-1227.-1057.1920.1057/693.-1057.1920.1057@693.-1057.1920.1057" timestamp="1602875467650" />
+    <state x="1453" y="-663" key="scopes" timestamp="1602874124958">
+      <screen x="693" y="-1057" width="1920" height="1057" />
+    </state>
+    <state x="1453" y="-663" key="scopes/0.23.1440.877/-1227.-1057.1920.1057/693.-1057.1920.1057@693.-1057.1920.1057" timestamp="1602874124958" />
+  </component>
+</project>
