@@ -1,4 +1,4 @@
-Create new branches off of the _main_ branch
+Create new branches off of the _main_ branch `git checkout -b [name of your new branch]` (exclude brackets)
 
 Preface the new branch name with your capitalized initials followed by a hyphen
 
